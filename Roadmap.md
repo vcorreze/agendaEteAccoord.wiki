@@ -15,6 +15,7 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 
 >Merci de me fournir: **TODO**
 >  - Logo / entête souhaité
+>  - Image favicon.ico
 >  - Les modifications de couleur souhaitées
 >  - Les textes à modifier par page (Accueil, Proposer un événement, Fils RSS et iCal, À propos, Statistiques)
 >  - L'adresse email pour le lien Contact

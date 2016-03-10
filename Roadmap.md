@@ -31,7 +31,7 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 >    - Aide pour l'ajout d'un événement : http://agendadulibre.qc.ca/event/help/
 >    - Confirmation de l'ajout d'un événement : http://agendadulibre.qc.ca/event/help/
 >  - L'adresse email pour le lien Contact
->  - Un code Google si suivi des statistiques souhaités (actuellement intégré ainsi : <meta name="google-site-verification" content="rz4d48R0H-Yiap5gO405faHZiTN-MiLNkkmlbhjsNSY" />)
+>  - Un code Google si suivi des statistiques souhaités (actuellement intégré via la balise meta google-site-verification)
 
 ## Adaptations fonctionnelles :
 

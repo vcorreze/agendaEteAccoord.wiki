@@ -22,7 +22,14 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 >  - Logo / entête souhaité
 >  - Image favicon.ico
 >  - Les modifications de couleur souhaitées
->  - Les textes à modifier par page (Accueil, Proposer un événement, Fils RSS et iCal, À propos, Statistiques)
+>  - Les textes à modifier par page : 
+>    - Accueil : http://agendadulibre.qc.ca
+>    - Proposer un événement : http://agendadulibre.qc.ca/event/new/
+>    - Fils RSS : http://agendadulibre.qc.ca/event/feeds/
+>    - À propos : http://agendadulibre.qc.ca/about/
+>    - Statistiques : http://agendadulibre.qc.ca/event/stats/
+>    - Aide pour l'ajout d'un événement : http://agendadulibre.qc.ca/event/help/
+>    - Confirmation de l'ajout d'un événement : http://agendadulibre.qc.ca/event/help/
 >  - L'adresse email pour le lien Contact
 
 ## Adaptations fonctionnelles :

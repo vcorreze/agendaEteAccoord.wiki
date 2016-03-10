@@ -42,9 +42,12 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 >  - Liste des quartiers
 >  - Liste des équipements (avec référence vers le quartier)
 
-## Problématiques abordées :
+## Problématiques abordées et adaptations futures à envisager :
 
-- La version de Django est assez vieille (1.6.5)
+- Supprimer toutes les utilisations "en dur" de "agenda.accoord.fr"
+  (ex 'www.agendadulibre.qc.ca') et utiliser un setting global. Ceci
+  est obligatoire si on souhaite avoir plusieurs instances, et/ou pouvoir
+  modifier l'adresse du site.
+- Migration vers une version plus récente de Django (actuellement 1.6.5)
 - Aucun test unitaire ou fonctionnel => pas de garantie sur le bon fonctionnement
-- Dépendances non fixées
 - Des issues non corrigées sur le dépôt d'origine

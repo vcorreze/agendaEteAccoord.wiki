@@ -13,9 +13,10 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 
 ## Adaptations graphiques :
 
-- Cacher la sélection français/anglais
-- Cacher les liens vers Github et Facebook
-- Modifier le lien twitter vers le compte de l’Accoord
+- [OK] Cacher la sélection français/anglais
+- [OK] Cacher les liens vers Github et Facebook
+- [OK] Modifier le lien twitter vers le compte de l’Accoord
+- Adapter le logo, le favicon, l'entête, les couleurs, les textes des différentes pages
 
 >Merci de me fournir: **TODO**
 >  - Logo / entête souhaité

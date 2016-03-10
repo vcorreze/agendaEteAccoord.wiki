@@ -3,9 +3,13 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 
 ## Adaptations techniques :
 
-- Validation de la procédure d'installation en développement
-- Validation de la procédure d'installation en production => tu pourras alors réaliser le déploiement initial
-- Figer les dépendances Python du projet
+- [OK] Revue des settings de base
+- [OK] Figer les dépendances Python du projet
+- [OK] Ne pas twitter les événements si le module est désactivé
+- [OK] Pouvoir désactiver le captcha du formulaire d'événément (désactivé par défaut)
+- [OK] Validation de la procédure d'installation en développement
+- [OK] Validation de la procédure d'installation en production
+- [OK] Plein de mentions à "www.agendadulibre.qc.ca" dans le code.... => remplacé par 'agenda.accoord.fr'
 
 ## Adaptations graphiques :
 

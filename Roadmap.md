@@ -47,7 +47,7 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
   - Pouvoir sélectionner et afficher tous les événements d'un quartier depuis la page d'accueil
   - Le calendrier possédera alors deux filtres : par quartier et par équipement
 
->Merci de me fournir: **TODO**
+>Merci de me fournir: **Done**
 >  - Liste des quartiers
 >  - Liste des équipements (avec référence vers le quartier)
 

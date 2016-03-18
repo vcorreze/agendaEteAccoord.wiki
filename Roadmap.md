@@ -66,6 +66,9 @@ Fonctionnalités :
 
 - [OK] La page d'ajout d'un événement est à présent privé, il faut se connecter pour y accéder.
 
+- [OK] La procédure d'installation indique une commande permettant d'importer les quartiers et équipements (
+  utilisation du fichier fournit convertit au format CSV et sans la première colonne ID_LIEU).
+
 >Merci de me fournir: **Done**
 >  - Liste des quartiers
 >  - Liste des équipements (avec référence vers le quartier)

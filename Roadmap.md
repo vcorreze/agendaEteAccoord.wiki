@@ -37,15 +37,34 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 
 ## Adaptations fonctionnelles :
 
-- Les "Régions" correspondent aux « Équipements"
-- Lors de l'ajout d'un événement, seule la ville Nantes sera proposée
-- Ajout d'une page d'accueil qui permet de sélectionner un équipement afin d’être redirigé vers son calendrier
-- Page d’ajout d’un événement : protéger ce formulaire (accès via un compte utilisateur) et supprimer le captcha
+On considère :
 
-## Si le budget du premier sprint nous le permet :
-  - Ajout de la notion de quartier associé à un équipement
-  - Pouvoir sélectionner et afficher tous les événements d'un quartier depuis la page d'accueil
-  - Le calendrier possédera alors deux filtres : par quartier et par équipement
+- Region = Quartier (id + nom + un nouveau champ modérateur) 
+- City = Équipement (nom, quartier, latitude, longitude + un nouveau champ adresse) 
+
+Fonctionnalités : 
+
+- [OK] À l’arrivée sur la page d’accueil on me demande de sélectionner un quartier.
+  S’affiche alors le calendrier du quartier avec la possibilité de filtrer les
+  événements sur un équipement particulier. Je peux revenir à la page d’accueil
+  pour sélectionner un quartier différent.
+
+- [OK] Lorsqu’un nouvel événement est ajouté, l’email de modération est envoyé uniquement
+  au modérateur du quartier correspondant (auparavant c'était envoyé à tous les utilisateurs).
+
+- [OK] Une nouvelle page permet à un utilisateur de modérer ses événements, c’est à dire
+  ceux des quartiers dont il est le modérateur.
+
+- [OK] Les actions de modération sur la page d'un événement sont à présent réservées au
+  modérateur du quartier concerné.
+
+- [OK] Une nouvelle action "Modifier" est disponible pour le modérateur lors de
+  la consultation d'un événement (il n'est plus obligatoire de passer par l'interface d'administration).
+
+- [OK] Une nouvelle action "Supprimer" est disponible pour le modérateur lors de
+  la consultation d'un événement (il n'est plus obligatoire de passer par l'interface d'administration).
+
+- [OK] La page d'ajout d'un événement est à présent privé, il faut se connecter pour y accéder.
 
 >Merci de me fournir: **Done**
 >  - Liste des quartiers

@@ -10,13 +10,15 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 - [OK] Validation de la procédure d'installation en développement
 - [OK] Validation de la procédure d'installation en production
 - [OK] Plein de mentions à corriger dans le code : www.agendadulibre.qc.ca, @agendadulibre.qc.ca, L'Agenda du libre du Québec, *Québec*, ...
+- [OK] Il semble que l’application essaye de twitter automatiquement tous les ajouts d’événements => corrigé, les tweets ne sont pas envoyés si la fonctionnalité n'est pas activée
 
 ## Adaptations graphiques :
 
 - [OK] Cacher la sélection français/anglais
 - [OK] Cacher les liens vers Github et Facebook
 - [OK] Modifier le lien twitter vers le compte de l’Accoord
-- Adapter le logo, le favicon, l'entête, les couleurs, les textes des différentes pages
+- [OK] Modifier les textes des différentes pages
+- Adapter le logo, le favicon, l'entête, les couleurs
 
 >Merci de me fournir: **TODO**
 >  - Logo / entête souhaité
@@ -39,8 +41,6 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 - Lors de l'ajout d'un événement, seule la ville Nantes sera proposée
 - Ajout d'une page d'accueil qui permet de sélectionner un équipement afin d’être redirigé vers son calendrier
 - Page d’ajout d’un événement : protéger ce formulaire (accès via un compte utilisateur) et supprimer le captcha
-
-> Question : Il semble que l’application essaye de twitter automatiquement tous les ajouts d’événements. Souhaites-tu conserver cette fonctionnalité ? Si non il faut la désactiver.
 
 ## Si le budget du premier sprint nous le permet :
   - Ajout de la notion de quartier associé à un équipement

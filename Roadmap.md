@@ -80,3 +80,5 @@ Fonctionnalités :
 - Migration vers une version plus récente de Django (actuellement 1.6.5)
 - Aucun test unitaire ou fonctionnel => pas de garantie sur le bon fonctionnement
 - Des issues non corrigées sur le dépôt d'origine
+- Utiliser un module de saisie plus convivial pour les événements
+- Permettre l'ajout d'image à un événement

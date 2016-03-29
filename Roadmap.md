@@ -18,9 +18,9 @@ Suite à notre réunion de ce jour, voici la roadmap de ce premier sprint et les
 - [OK] Cacher les liens vers Github et Facebook
 - [OK] Modifier le lien twitter vers le compte de l’Accoord
 - [OK] Modifier les textes des différentes pages
-- Adapter le logo, le favicon, l'entête, les couleurs
+- [OK] Adapter le logo, le favicon, l'entête, les couleurs
 
->Merci de me fournir: **TODO**
+>Merci de me fournir: [DONE]
 >  - Logo / entête souhaité
 >  - Image favicon.ico
 >  - Les modifications de couleur souhaitées
@@ -69,7 +69,7 @@ Fonctionnalités :
 - [OK] La procédure d'installation indique une commande permettant d'importer les quartiers et équipements (
   utilisation du fichier fournit convertit au format CSV et sans la première colonne ID_LIEU).
 
->Merci de me fournir: **Done**
+>Merci de me fournir: [Done]
 >  - Liste des quartiers
 >  - Liste des équipements (avec référence vers le quartier)
 
@@ -82,3 +82,5 @@ Fonctionnalités :
 - Des issues non corrigées sur le dépôt d'origine
 - Utiliser un module de saisie plus convivial pour les événements
 - Permettre l'ajout d'image à un événement
+
+Ces questions ont été transposées dans les **Milestone**, en particulier dans "changement de fond"
